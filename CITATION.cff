@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the original Zenodo preprint."
+title: "Is an infinite market the limit of finite markets? Exact prices and deterministic disclosure with three assets"
+authors:
+  - family-names: "Liu"
+    given-names: "Zhouding"
+doi: "10.5281/zenodo.25526424"
+version: "v1"
+date-released: 2026-12-22
+license: CC-BY-4.0
+url: "https://doi.org/10.5281/zenodo.25526424"
+preferred-citation:
+  type: generic
+  title: "Is an infinite market the limit of finite markets? Exact prices and deterministic disclosure with three assets"
+  authors:
+    - family-names: "Liu"
+      given-names: "Zhouding"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25526424"
+  url: "https://doi.org/10.5281/zenodo.25526424"
